@@ -1,0 +1,11 @@
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\bin\Debug\net10.0\libCompEmp.deps.json
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\bin\Debug\net10.0\libCompEmp.dll
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\bin\Debug\net10.0\libCompEmp.pdb
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.AssemblyInfoInputs.cache
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.AssemblyInfo.cs
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.csproj.CoreCompileInputs.cache
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.dll
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\refint\libCompEmp.dll
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\libCompEmp.pdb
+C:\Users\CEH9I\Desktop\Pracrica\src\libCompEmp\obj\Debug\net10.0\ref\libCompEmp.dll
